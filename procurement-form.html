@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Karbu forms</title>
+    <link rel="stylesheet" href="procurement.css">
 </head>
 <body>
     <header>
@@ -12,7 +13,7 @@
         <form action="/submit-procurement" method="POST">
                 
 
-                    <label for="supplier-name">Supplier Name <span style="color: red;">*</span></label>
+                    <label class=" supplier-label" for="supplier-name">Supplier Name <span style="color: red;">*</span></label>
                     <input type="text" id="supplier-name" name="supplier_name" placeholder="E.g., Tech Distributors Ltd" required>
                 
                     <label for="supplier-contact">Supplier Contact <span style="color: red;">*</span></label>
