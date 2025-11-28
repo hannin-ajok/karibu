@@ -1,6 +1,6 @@
 itialize: git init
 stage: git add.
-commit:git commit -m "worked on my karibu website"
+commit:git commit -m "my assignment one"
 push:git push -u origin main 
       ensure: Add remote url for repo: git remote add original url
       confirm: git remote -v
